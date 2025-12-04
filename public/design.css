@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+
+.report-page-container {
+    width: 95%;
+    max-width: 320px;
+    margin: auto;
+    min-height: 90vh;
+    padding: 25px;
+    border-radius: 20px;
+    background: linear-gradient(to bottom, #0000ff, #ff0000);
+    color: #fff;
+}
+
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+.logo-text {
+    font-size: 20px;
+    font-weight: bold;
+}
+.icons i {
+    padding: 0 8px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+.report-box {
+    background: rgba(255,255,255,0.25);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    margin-top: 10px;
+}
+.report-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+.upload-area {
+    height: 160px;
+    background: #f2f2f2;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 40px;
+    color: #666;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+.upload-icon {
+    font-size: 35px;
+    margin-bottom: 5px;
+}
+.location-input {
+    position: relative;
+}
+.location-input input {
+    margin-top: 3px;
+    margin-bottom: 5px;
+    width: 83.5%;
+    padding: 10px;
+    padding-right: 33px;
+    border-radius: 8px;
+    border: none;
+}
+.location-input i {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #444;
+}
+
+
+textarea {
+    width: 92.5%;
+    padding: 10px;
+    height: 80px;
+    border-radius: 8px;
+    border: none;
+    resize: none;
+    margin-top: 10px;
+}
+
+
+.submit-btn {
+    width: 100%;
+    background: black;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+
+.bottom-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+.btn-primary, .btn-secondary {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btn-primary { background: white; color: black; }
+.btn-secondary { background: rgba(255,255,255,0.5); } 
